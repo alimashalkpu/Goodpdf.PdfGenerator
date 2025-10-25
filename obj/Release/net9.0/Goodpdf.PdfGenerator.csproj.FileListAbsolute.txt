@@ -1,0 +1,11 @@
+E:\AliWorkspace\projects\aaaaaaaa\asp\Goodpdf.PdfGenerator\bin\Release\net9.0\Goodpdf.PdfGenerator.deps.json
+E:\AliWorkspace\projects\aaaaaaaa\asp\Goodpdf.PdfGenerator\bin\Release\net9.0\Goodpdf.PdfGenerator.dll
+E:\AliWorkspace\projects\aaaaaaaa\asp\Goodpdf.PdfGenerator\bin\Release\net9.0\Goodpdf.PdfGenerator.pdb
+E:\AliWorkspace\projects\aaaaaaaa\asp\Goodpdf.PdfGenerator\obj\Release\net9.0\Goodpdf.PdfGenerator.GeneratedMSBuildEditorConfig.editorconfig
+E:\AliWorkspace\projects\aaaaaaaa\asp\Goodpdf.PdfGenerator\obj\Release\net9.0\Goodpdf.PdfGenerator.AssemblyInfoInputs.cache
+E:\AliWorkspace\projects\aaaaaaaa\asp\Goodpdf.PdfGenerator\obj\Release\net9.0\Goodpdf.PdfGenerator.AssemblyInfo.cs
+E:\AliWorkspace\projects\aaaaaaaa\asp\Goodpdf.PdfGenerator\obj\Release\net9.0\Goodpdf.PdfGenerator.csproj.CoreCompileInputs.cache
+E:\AliWorkspace\projects\aaaaaaaa\asp\Goodpdf.PdfGenerator\obj\Release\net9.0\Goodpdf.PdfGenerator.dll
+E:\AliWorkspace\projects\aaaaaaaa\asp\Goodpdf.PdfGenerator\obj\Release\net9.0\refint\Goodpdf.PdfGenerator.dll
+E:\AliWorkspace\projects\aaaaaaaa\asp\Goodpdf.PdfGenerator\obj\Release\net9.0\Goodpdf.PdfGenerator.pdb
+E:\AliWorkspace\projects\aaaaaaaa\asp\Goodpdf.PdfGenerator\obj\Release\net9.0\ref\Goodpdf.PdfGenerator.dll

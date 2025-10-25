@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Goodpdf.PdfGenerator</id>
+    <version>1.0.0</version>
+    <authors>YourName</authors>
+    <description>Goodpdf.PdfGenerator — Razor to PDF generator using wkhtmltopdf.</description>
+    <tags>pdf razor aspnetcore wkhtmltopdf</tags>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net9.0" />
+    </dependencies>
+    <frameworkReferences>
+      <group targetFramework="net9.0">
+        <frameworkReference name="Microsoft.AspNetCore.App" />
+      </group>
+    </frameworkReferences>
+  </metadata>
+  <files>
+    <file src="E:\AliWorkspace\projects\aaaaaaaa\asp\Goodpdf.PdfGenerator\bin\Debug\net9.0\Goodpdf.PdfGenerator.dll" target="lib\net9.0\Goodpdf.PdfGenerator.dll" />
+  </files>
+</package>

@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageId>Goodpdf.PdfGenerator</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Ali Mashal Frozan</Authors>
+    <Description>Goodpdf.PdfGenerator — Razor to PDF generator using wkhtmltopdf.</Description>
+    <PackageTags>pdf razor aspnetcore wkhtmltopdf</PackageTags>
+  </PropertyGroup>
+
+  <!-- ✅ Use FrameworkReference, not PackageReference -->
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+</Project>
